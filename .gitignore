@@ -1,0 +1,14 @@
+.DS_Store
+.claude/
+
+# Dataset (too large for GitHub, available from course site)
+student_data.zip
+student_data/
+
+# Local checkpoints (regenerated from training)
+ckpt*/
+*.pt
+
+# Python
+__pycache__/
+*.pyc
